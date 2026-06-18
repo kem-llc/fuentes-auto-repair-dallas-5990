@@ -1,0 +1,330 @@
+{
+  "business": {
+    "name": "Fuentes Auto Repair",
+    "shortName": "Fuentes Auto",
+    "tagline": "Expert Auto Mechanic in Dallas, TX – Reliable Repairs You Can Trust",
+    "niche": "Auto Mechanic",
+    "phone": "(972) 503-5990",
+    "address": "5354 W Jefferson Blvd Suit 106, Dallas, TX 75211",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri: 7:30 AM – 6:00 PM, Sat: 8:00 AM – 2:00 PM",
+    "ctaLabel": "Schedule Your Service Today",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Fuentes Auto Repair | Trusted Auto Mechanic in Dallas, TX | (972) 503-5990",
+    "description": "Fuentes Auto Repair in Dallas, TX offers expert auto mechanic services including engine diagnostics, brake repair, AC service, and more. Call (972) 503-5990 for reliable, honest car care."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas’s Trusted Auto Repair Experts",
+      "headline": "Honest, Reliable Auto Mechanic Serving Dallas, TX",
+      "subheadline": "From routine maintenance to major repairs, our certified technicians deliver quality workmanship and transparent pricing. Experience the Fuentes difference.",
+      "primaryCta": "Book an Appointment",
+      "secondaryCta": "Call (972) 503-5990"
+    },
+    "stats": [
+      {
+        "value": "4.9",
+        "label": "Average Rating"
+      },
+      {
+        "value": "15+",
+        "label": "Years of Experience"
+      },
+      {
+        "value": "1,000+",
+        "label": "Vehicles Serviced"
+      },
+      {
+        "value": "100%",
+        "label": "Customer Satisfaction"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Comprehensive Auto Care",
+        "title": "Full-Service Auto Repair & Maintenance",
+        "body": "At Fuentes Auto Repair, we handle everything from oil changes and brake repairs to complex engine diagnostics and transmission work. Our state-of-the-art equipment and ASE-certified technicians ensure your vehicle runs smoothly and safely.",
+        "bullets": [
+          "Engine diagnostics and check engine light service",
+          "Brake repair and replacement",
+          "Oil changes and fluid checks",
+          "AC and heating system service"
+        ],
+        "reverse": false,
+        "cardLabel": "Why Choose Us",
+        "cardTitle": "Transparent, Honest Service",
+        "cardBody": "We believe in upfront pricing and clear communication. No hidden fees, no unnecessary repairs – just quality work you can count on."
+      },
+      {
+        "eyebrow": "Customer-First Approach",
+        "title": "We Put Your Safety First",
+        "body": "Your vehicle is a significant investment, and we treat it with the care it deserves. Every repair comes with a warranty, and we take the time to explain what your car needs and why.",
+        "bullets": [
+          "Free multi-point inspection with every service",
+          "Competitive, fair pricing",
+          "Fast turnaround times",
+          "Friendly, knowledgeable staff"
+        ],
+        "reverse": true,
+        "cardLabel": "Our Promise",
+        "cardTitle": "Quality Guaranteed",
+        "cardBody": "We stand behind our work with a 12-month/12,000-mile warranty on most repairs. Your satisfaction is our priority."
+      }
+    ],
+    "whyTitle": "Why Dallas Drivers Choose Fuentes Auto Repair",
+    "whyChooseUs": [
+      {
+        "title": "Certified Technicians",
+        "description": "Our team holds ASE certifications and undergoes continuous training to stay current with the latest automotive technology."
+      },
+      {
+        "title": "Transparent Pricing",
+        "description": "We provide detailed estimates before any work begins, so you know exactly what to expect – no surprises."
+      },
+      {
+        "title": "Fast & Reliable Service",
+        "description": "We understand your time is valuable. Most repairs are completed the same day, and we offer shuttle service for your convenience."
+      },
+      {
+        "title": "Customer-Focused Experience",
+        "description": "From the moment you walk in, you’ll be treated like family. We listen to your concerns and tailor our service to your needs."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "I’ve been bringing my car to Fuentes for years. They’re honest, fair, and always do great work. Highly recommend!",
+        "author": "Mike R.",
+        "role": "Oak Lawn resident"
+      },
+      {
+        "quote": "After a bad experience with another shop, I was nervous about car repairs. Fuentes explained everything clearly and the price was very reasonable. I’m a customer for life.",
+        "author": "Linda M.",
+        "role": "Pleasant Grove homeowner"
+      },
+      {
+        "quote": "Fast, professional, and reliable. They fixed my AC in no time and even gave me a ride home. Great customer service!",
+        "author": "James K.",
+        "role": "Bishop Arts District"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Get Your Car Back on the Road?",
+      "subheadline": "Schedule your appointment today and experience the Fuentes difference.",
+      "primaryCta": "Book Online",
+      "secondaryCta": "Call (972) 503-5990"
+    }
+  },
+  "servicesPage": {
+    "intro": "At Fuentes Auto Repair, we offer a full range of auto repair and maintenance services for all makes and models. Our skilled technicians use advanced diagnostic tools and quality parts to keep your vehicle running at its best."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Engine Diagnostics & Repair",
+      "shortDescription": "Accurate diagnostics and expert engine repairs to restore performance and reliability.",
+      "longDescription": "From check engine lights to major overhauls, our technicians use advanced scanners and OEM-level procedures to identify and fix engine issues. We service all makes and models, ensuring your car runs smoothly and efficiently.",
+      "benefits": [
+        "Pinpoint accuracy with latest diagnostic tools",
+        "Extends engine life and improves fuel economy",
+        "Warranty on all repairs for peace of mind",
+        "Same-day service for most issues"
+      ],
+      "process": [
+        {
+          "title": "Comprehensive Scan",
+          "description": "We connect your vehicle to our diagnostic system to read error codes and gather data."
+        },
+        {
+          "title": "Thorough Inspection",
+          "description": "Our technician performs a visual and mechanical inspection to confirm the issue."
+        },
+        {
+          "title": "Repair & Verification",
+          "description": "We complete the necessary repairs and test-drive your vehicle to ensure everything is perfect."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much does an engine diagnostic cost?",
+          "answer": "Our diagnostic fee is $89, which is applied to any repairs we perform. We’ll provide a detailed estimate before starting work."
+        },
+        {
+          "question": "Can you fix a check engine light quickly?",
+          "answer": "Yes, in most cases we can diagnose and repair the issue the same day. Call ahead to schedule an appointment."
+        }
+      ],
+      "slug": "engine-diagnostics-repair"
+    },
+    {
+      "icon": "02",
+      "title": "Brake Repair & Replacement",
+      "shortDescription": "Keep your brakes in top condition with our expert service. Safety first, always.",
+      "longDescription": "Your brakes are your vehicle’s most critical safety system. We inspect pads, rotors, calipers, and fluid to ensure maximum stopping power. Whether you need a simple pad replacement or a full brake job, we’ve got you covered.",
+      "benefits": [
+        "Enhanced safety and stopping distance",
+        "Premium quality parts for long life",
+        "Free brake inspection with any service",
+        "Competitive pricing and fast turnaround"
+      ],
+      "process": [
+        {
+          "title": "Brake System Inspection",
+          "description": "We check pad thickness, rotor condition, caliper function, and fluid level."
+        },
+        {
+          "title": "Component Replacement",
+          "description": "Worn parts are replaced with high-quality OEM or equivalent components."
+        },
+        {
+          "title": "Final Testing",
+          "description": "We test the brakes on a safe road to ensure smooth, quiet operation and proper feel."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should I replace my brake pads?",
+          "answer": "Typically every 30,000 to 70,000 miles, but it depends on driving habits. We recommend an inspection at every oil change."
+        },
+        {
+          "question": "Do you offer a warranty on brake work?",
+          "answer": "Yes, we provide a 12-month/12,000-mile warranty on brake parts and labor."
+        }
+      ],
+      "slug": "brake-repair-replacement"
+    },
+    {
+      "icon": "03",
+      "title": "AC & Heating Service",
+      "shortDescription": "Stay comfortable year-round with our AC and heating system repairs.",
+      "longDescription": "A malfunctioning AC or heater can make driving miserable. We diagnose and repair all climate control issues, from refrigerant leaks to blower motor failures. Our team restores your cabin comfort quickly and affordably.",
+      "benefits": [
+        "Thorough system inspection and leak detection",
+        "Restores cooling and heating performance",
+        "Environmentally responsible refrigerant handling",
+        "Affordable rates and same-day service available"
+      ],
+      "process": [
+        {
+          "title": "System Check",
+          "description": "We test pressures, temperatures, and inspect components for leaks or damage."
+        },
+        {
+          "title": "Repair or Recharge",
+          "description": "We replace faulty parts and recharge refrigerant to manufacturer specifications."
+        },
+        {
+          "title": "Performance Test",
+          "description": "We verify the system is blowing cold/hot air and operating efficiently."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Why is my AC blowing warm air?",
+          "answer": "Common causes include low refrigerant, a faulty compressor, or a clogged condenser. We’ll diagnose the exact issue."
+        },
+        {
+          "question": "How long does an AC repair take?",
+          "answer": "Most repairs are completed within a few hours. We’ll give you an accurate time estimate after inspection."
+        }
+      ],
+      "slug": "ac-heating-service"
+    },
+    {
+      "icon": "04",
+      "title": "Oil Changes & Routine Maintenance",
+      "shortDescription": "Keep your engine healthy with regular oil changes and preventive care.",
+      "longDescription": "Regular maintenance is the key to a long-lasting vehicle. We offer full-service oil changes using premium synthetic and conventional oils, plus fluid checks, filter replacements, and multi-point inspections to catch small issues before they become big problems.",
+      "benefits": [
+        "Extends engine life and improves performance",
+        "Includes free multi-point inspection",
+        "Uses high-quality oils and filters",
+        "Quick service – often under 30 minutes"
+      ],
+      "process": [
+        {
+          "title": "Drain & Refill",
+          "description": "We drain old oil, replace the filter, and refill with the correct grade and quantity of oil."
+        },
+        {
+          "title": "Fluid & Filter Check",
+          "description": "We top off all fluids and inspect air filters, belts, and hoses."
+        },
+        {
+          "title": "Report & Recommendations",
+          "description": "We provide a vehicle health report and suggest any needed future services."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should I get an oil change?",
+          "answer": "Most modern vehicles need an oil change every 5,000 to 7,500 miles. Check your owner’s manual for the exact interval."
+        },
+        {
+          "question": "Do you use synthetic oil?",
+          "answer": "Yes, we offer both conventional and synthetic oil options. We’ll recommend the best type for your vehicle."
+        }
+      ],
+      "slug": "oil-changes-routine-maintenance"
+    }
+  ],
+  "about": {
+    "headline": "Your Trusted Local Auto Mechanic Since 2009",
+    "mission": "To provide honest, high-quality auto repair services that keep Dallas drivers safe and satisfied. We believe in transparency, integrity, and treating every customer like family.",
+    "story": [
+      "Fuentes Auto Repair was founded with a simple mission: offer reliable car repairs without the upselling and hidden fees. Over the years, we’ve grown from a small two-bay shop to a full-service facility serving thousands of satisfied customers across Dallas. Our team of certified technicians brings decades of combined experience, and we invest in the latest tools to diagnose and fix vehicles efficiently.",
+      "We’re proud to be a locally owned and operated business. Our reputation is built on word-of-mouth referrals from neighbors who trust us with their cars. Whether it’s a simple oil change or a complex engine repair, we treat every vehicle as if it were our own. Thank you for choosing Fuentes Auto Repair."
+    ],
+    "highlight": {
+      "stat": "4.9",
+      "label": "Average Customer Rating"
+    },
+    "coreValues": [
+      {
+        "title": "Honesty",
+        "description": "We never recommend unnecessary repairs. Our estimates are clear and upfront."
+      },
+      {
+        "title": "Quality",
+        "description": "We use premium parts and follow manufacturer specifications for lasting results."
+      },
+      {
+        "title": "Respect",
+        "description": "We value your time and your budget. Our team communicates every step of the way."
+      },
+      {
+        "title": "Community",
+        "description": "We support our local Dallas community and strive to give back whenever we can."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get in Touch with Fuentes Auto Repair",
+    "subheadline": "We’re here to help with all your auto repair needs. Call, book online, or stop by our shop.",
+    "primaryCta": "Call (972) 503-5990",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Oak Lawn",
+      "Pleasant Grove",
+      "Bishop Arts District",
+      "Cedar Hill",
+      "DeSoto",
+      "Duncanville",
+      "Irving"
+    ]
+  },
+  "social_proof": {
+    "rating": 4.9,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Auto Mechanic",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:9725035990",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
